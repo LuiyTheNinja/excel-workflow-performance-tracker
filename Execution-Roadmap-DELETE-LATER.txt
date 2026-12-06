@@ -1,0 +1,7 @@
+1. Sanitized Workbook Template: Build templates/Throughput-Tracker-Template.xlsx with clean Dash and Script tabs, realistic dummy numbers, and conditional formatting so any operations team can deploy it immediately.
+
+2. Multi-Day Gap Verification: Verify and document how Priority 2 handles weekends/holidays (e.g., Monday afternoon looking back to Friday's >= 16:20 snapshot rather than an empty Sunday row).
+
+3. Visuals & Flow Diagram: Capture redacted screenshots of Dash and Script and embed a Mermaid flowchart in the README.
+
+4. Power Automate Guide & Impact Brief: Author docs/setup-and-power-automate-guide.md (scheduled triggers at 08:30 and 16:30) and a 1-page docs/operational-impact-brief.md.
