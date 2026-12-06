@@ -220,6 +220,23 @@ Dashboard B10
 
 ---
 
+### Baseline Calculation Decision Tree
+
+```mermaid
+flowchart TD
+    A[Script Triggered] --> B[Append Timestamped Snapshot to Script Tab]
+    B --> C{Time >= 12:00 PM?}
+    C -- No (Morning) --> D[Log Snapshot Only & Exit]
+    C -- Yes (Afternoon) --> E{Morning Snapshot Exists Today?}
+    E -- Yes --> F[Baseline = Today's Morning Count]
+    E -- No --> G[Find Most Recent Prior Afternoon >= 16:20]
+    G --> H[Baseline = Prior Valid Afternoon Count]
+    F --> I[Completed Today = Current Count - Baseline]
+    H --> I
+    I --> J[Write Result to Column E & Dash!B10]
+
+---
+
 # Worksheet Structure
 
 ## Dashboard Worksheet
